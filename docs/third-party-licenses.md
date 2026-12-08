@@ -18,7 +18,7 @@ Reproduce with `cargo metadata --locked --format-version 1 --filter-platform x86
 - `libsqlite3-sys` 0.30.1 is MIT-licensed; its `bundled` feature is enabled. The bundled SQLite source contains a public-domain dedication. Review the SQLite source and any additional bundled content separately rather than assuming the wrapper license covers it.
 - Inventory dependency license texts, copyright notices, and any embedded or nested third-party components for the exact artifact. Package all required materials with binaries and images, and review base images, operating-system packages, OpenSSH and other bundled tools once chosen.
 
-No root NOTICE file was found in a scan of package roots and nested directories up to four levels deep. This is not proof that no attribution exists elsewhere; review included license texts, source headers and embedded components. No third-party notice bundle has yet been produced. No distribution format or container base image has been selected.
+No root NOTICE file was found in a scan of package roots and nested directories up to four levels deep. This is not proof that no attribution exists elsewhere; review included license texts, source headers and embedded components. A preliminary collection of upstream license files is available in [third-party-licenses](../third-party-licenses/README.md); it is not a validated distribution notice bundle. Linux binaries and Docker images are intended distribution formats; no container base image has been selected.
 
 ## Inventory
 
