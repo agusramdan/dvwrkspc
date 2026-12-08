@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed
+Accepted
 
 ## Context
 
@@ -10,7 +10,7 @@ The server needs a small, maintainable initial structure.
 
 ## Decision
 
-Propose a small binary with configuration, HTTP health handling, and SQLite initialization; introduce modules only as needed.
+Use a small binary with configuration, HTTP health handling, and SQLite initialization; introduce modules only as needed.
 
 ## Rationale
 
@@ -18,7 +18,7 @@ A small structure limits speculative abstraction while keeping responsibilities 
 
 ## Consequences
 
-Implementation depends on maintainer approval and a concrete dependency and security review.
+Keep the initial structure small and introduce modules when justified. Review dependencies and security as functionality grows.
 
 ## Alternatives considered
 

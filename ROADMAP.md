@@ -1,9 +1,9 @@
 # Roadmap
 
-All phases are planned; acceptance requires implementation and validation, not documentation alone except Phase 0.
+Phase 1 foundation acceptance checks have passed and the changes are awaiting manual review. Later phases remain planned.
 
 - **Phase 0 — Documentation and architecture:** consistent architecture, security boundaries, ADRs, and explicit open questions reviewed.
-- **Phase 1 — Rust server foundation:** server builds and runs, configuration and health endpoint tested, SQLite persistence and migrations verified.
+- **Phase 1 — Rust server foundation (ready for manual review):** server builds and runs, configuration and health endpoint tested, SQLite persistence and migrations verified.
 - **Phase 2 — Authentication and device enrollment:** chosen authentication and proof of key ownership tested; device registration, association, revocation and audit records work.
 - **Phase 3 — SSH access and public key provisioning:** authorized ProxyJump works with verified host keys; unauthorized forwarding and revoked new connections are denied; session behavior tested.
 - **Phase 4 — Workspace lifecycle management:** create, start, stop, restart, delete, inspect and list workspaces with isolation and failure recovery tested.
@@ -13,6 +13,6 @@ All phases are planned; acceptance requires implementation and validation, not d
 
 ## Phase 1 minimum scope and acceptance
 
-Subject to approval of the proposed HTTP framework, database access library, and application structure, establish a minimal Rust management server with configurable settings, a health endpoint, SQLite initialization, and versioned migrations. Relevant requirements include FR-PLT-001 through FR-PLT-005. Do not expose protected management operations before authentication and authorization are designed.
+Using the accepted HTTP framework, database access library, and application structure, establish a minimal Rust management server with configurable settings, a health endpoint, SQLite initialization, and versioned migrations. Relevant requirements include FR-PLT-001 through FR-PLT-005. Do not expose protected management operations before authentication and authorization are designed.
 
-Acceptance requires a repeatable build; documented configuration and startup; a health request that returns the expected response; automated checks for configuration failures and health behavior; and a migration and persistence check across a restart. Run formatting, lint, and tests where available, and document limitations. The present Hello World scaffold does not satisfy these criteria.
+Acceptance requires a repeatable build; documented configuration and startup; a health request that returns the expected response; automated checks for configuration failures and health behavior; and a migration and persistence check across a restart. Run formatting, lint, and tests where available, and document limitations. The current foundation provides the health endpoint, configuration, SQLite initialization, and migration checks; workspace management remains future work.

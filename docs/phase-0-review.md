@@ -9,7 +9,7 @@
 
 ## Open decisions
 
-Authentication and identity, frontend, Git worktrees versus clones, workspace isolation, SSH host-key trust distribution, background jobs, Docker access, SSH authorization, reverse proxy integration and multi-host orchestration remain open. HTTP framework, database access library and initial application structure are proposed in ADRs 0010–0012 and require approval before dependent implementation. The project has not implemented the target security or workspace capabilities.
+Authentication and identity, frontend, Git worktrees versus clones, workspace isolation, SSH host-key trust distribution, background jobs, Docker access, SSH authorization, reverse proxy integration and multi-host orchestration remain open. The HTTP framework and database access library are accepted in ADRs 0010 and 0011. The initial application structure is accepted in ADR 0012. The project has not implemented the target security or workspace capabilities.
 
 ## Phase 1
 

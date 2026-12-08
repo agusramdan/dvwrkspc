@@ -11,8 +11,8 @@ Accepted records capture confirmed decisions; proposals require review. Change a
 - [Dev Containers and Compose](0007-devcontainer-and-docker-compose.md)
 - [Apache License 2.0](0008-apache-2.0-license.md)
 - [PostgreSQL in Version 2](0009-postgresql-v2.md) — Accepted
-- [HTTP framework](0010-http-framework.md) — Proposed
-- [Database access library](0011-database-access.md) — Proposed
-- [Initial application structure](0012-application-structure.md) — Proposed
+- [HTTP framework](0010-http-framework.md) — Accepted
+- [Database access library](0011-database-access.md) — Accepted
+- [Initial application structure](0012-application-structure.md) — Accepted
 
 Use the [ADR template](template.md) for new decisions.

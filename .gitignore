@@ -1,1 +1,4 @@
 /target
+/dvwrkspc.sqlite3
+/dvwrkspc.sqlite3-shm
+/dvwrkspc.sqlite3-wal
