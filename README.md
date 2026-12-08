@@ -2,7 +2,7 @@
 
 A planned self-hosted development workspace management server for people and AI agents: **One Task. One Branch. One Workspace.** It aims to provide isolated remote development with standard OpenSSH and VS Code Remote SSH, without a proprietary client or local Docker installation.
 
-The project is at architecture phase: only a Rust Hello World scaffold exists. The capabilities below are plans, not implemented features.
+The project is building its initial Rust server foundation. The workspace management capabilities below are planned, not implemented features.
 
 ```mermaid
 flowchart LR
@@ -19,3 +19,11 @@ Planned capabilities include device enrollment, SSH key provisioning, workspace 
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE) (SPDX: Apache-2.0). Personal, commercial, enterprise, self-hosted and managed cloud use are permitted under its terms.
+
+## Development server
+
+Run `cargo run --locked` to start the development server. `DVWRKSPC_LISTEN` sets the listening socket address (default `127.0.0.1:3000`); `DVWRKSPC_DATABASE_PATH` sets the SQLite file path (default `dvwrkspc.sqlite3` in the working directory). The parent directory must exist. The server creates the file if necessary and applies embedded versioned migrations before listening. Store the database on persistent storage for deployment.
+
+`GET /health` returns `ok` when the server responds. It is a liveness check, not a continuous database readiness check. The server does not yet provide authentication or workspace management.
+
+The integration tests verify that a SQLite database and its applied migration record survive a server process restart. This is not a backup or recovery procedure.

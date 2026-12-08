@@ -940,9 +940,9 @@ Recovery must not silently delete workspace resources or uncommitted source chan
 | Multi-container environments | Docker Compose | Confirmed direction |
 | Environment specification | Dev Container | Confirmed direction |
 | Source control | Git | Confirmed direction |
-| HTTP framework | Axum | Proposed |
+| HTTP framework | Axum | Accepted |
 | Async runtime | Tokio | Proposed |
-| Database access | SQLx | Proposed |
+| Database access | SQLx | Accepted |
 | Serialization | Serde | Proposed |
 | Logging | Tracing | Proposed |
 | Docker integration | Docker CLI and/or Bollard | Proposed |
