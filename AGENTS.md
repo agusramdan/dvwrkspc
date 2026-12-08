@@ -311,3 +311,7 @@ The maintainer retains authority over:
 
 AI coding agents may propose improvements but must not silently redefine these decisions.
 Repository documentation, comments, and source code must use formal English, except for translation files.
+
+## Developer Skills
+
+Discover available repository skills under `.agents/skills/` and consult [the skill catalog](docs/skills.md). Select the minimum relevant combination and apply specialized skills when appropriate. Follow project requirements and accepted ADRs, and report significant validation gaps. Do not load every skill for every task.
